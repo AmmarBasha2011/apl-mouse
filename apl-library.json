@@ -1,0 +1,20 @@
+{
+  "name": "mouse",
+  "package": "mouse",
+  "version": "1.0.0",
+  "title": "مكتبة mouse للغة APL",
+  "description": "مكتبة mouse للغة APL. كلمات عربية للغة APL تلف حزمة mouse.",
+  "entry": "mouse_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "mouse"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "mouse"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-mouse"
+}
